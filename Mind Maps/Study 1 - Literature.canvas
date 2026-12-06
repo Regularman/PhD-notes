@@ -13,7 +13,7 @@
 		{"id":"d765fd3315517d96","type":"text","text":"# ~={red}Geothermal=~","x":1180,"y":-65,"width":250,"height":60,"color":"1"},
 		{"id":"efb0202710184121","type":"file","file":"PhD-notes/Literature Review/2026 - Assessing geothermal potential - A rapid workflow for feasibility and cost analysis.md","x":580,"y":257,"width":400,"height":125,"color":"1"},
 		{"id":"80be0a7c0e538be3","type":"file","file":"PhD-notes/Literature Review/2025 - GeoMap Oceania Beta User guide.md","x":580,"y":435,"width":400,"height":105,"color":"1"},
-		{"id":"3c6653ec799984af","x":-790,"y":-73,"width":250,"height":60,"type":"text","text":"# SPORES research"}
+		{"id":"3c6653ec799984af","x":-790,"y":-73,"width":250,"height":68,"color":"4","type":"text","text":"# ~={green}SPORES research=~"}
 	],
 	"edges":[
 		{"id":"a800356935fd5ed7","fromNode":"0cd2d357f99ab5ea","fromSide":"left","toNode":"833484a9ac6896e9","toSide":"right"},
