@@ -38,7 +38,7 @@ Ways to allocate relaxation
 
 ## Significance of the dual variable
 
-The dual variable price on the 
+The dual variable price on the objective function reveals if the resource is in abundance. If there is a shadow, then that indicates that a relaxation of the constraint by one unit will produce a solution that is more different than the solution produced by relax
 ## How to measure the difference between variables
 
 Found that the difference diminishes the more iterations go by. We can measure the differences between models through the following method
