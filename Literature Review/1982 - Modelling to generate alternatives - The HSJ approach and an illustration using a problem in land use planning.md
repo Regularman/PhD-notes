@@ -14,4 +14,4 @@ https://www.jstor.org/stable/2630877?seq=1
 
 ## Different initial solutiont
 
-The entire procedure can be started by using a different ini
+The entire procedure can be started by using a different initial solution
