@@ -28,4 +28,4 @@ By doing this, Brill commented that some objectives have larger possible values/
 
 ![[Screenshot 2026-12-07 125025.png]]
 
-Note that the environmental constraint was the 
+Note that the environmental constraint was the consider i
