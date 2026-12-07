@@ -1,0 +1,6 @@
+https://www.jstor.org/stable/2630877?seq=1
+
+# Alternatives to MGA 
+
+- Parametric sensitivities on the existing optimization model
+- Generating planning alternatives at random (difficult in high dimensional cases )
