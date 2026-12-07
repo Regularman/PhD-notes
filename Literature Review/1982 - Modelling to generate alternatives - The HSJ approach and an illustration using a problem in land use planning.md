@@ -41,6 +41,7 @@ Ways to allocate relaxation
 Found that the difference diminishes the more iterations go by. We can measure the differences between models through the following method
 
 - Visual inspection of the different decision variables
+- Variance and differences based on an unmodelled metric (in this case environmental objective)
 ## Sensitivity to different relaxation thresholds
 
 There is an interesting result when relaxing the threshold to 5%, 10%, 20%, and 40% of the available range.
