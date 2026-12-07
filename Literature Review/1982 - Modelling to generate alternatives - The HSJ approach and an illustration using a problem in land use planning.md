@@ -29,3 +29,11 @@ By doing this, Brill commented that some objectives have larger possible values/
 ![[Screenshot 2026-12-07 125025.png]]
 
 Note that the environmental constraint was the consider in the post analysis.  
+
+Ways to allocate relaxation 
+- A fixed percentage of the best possible value of that objective function
+- A fixed percentage of the possible range of that objective function
+- A fixed percentage of the value of that objective function obtained in the first solution
+- A fixed percentage of the possible relaxation for the objective function
+
+## How to measure the difference between variables

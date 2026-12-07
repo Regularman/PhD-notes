@@ -1,5 +1,6 @@
 {
 	"nodes":[
+		{"id":"8026502ad0e80055","x":-1181,"y":573,"width":400,"height":400,"type":"file","file":"PhD-notes/Literature Review/1982 - Modelling to generate alternatives - The HSJ approach and an illustration using a problem in land use planning.md"},
 		{"id":"0cd2d357f99ab5ea","type":"text","text":"# ~={cyan}Cost=~ ","x":360,"y":-10,"width":250,"height":60,"color":"5"},
 		{"id":"833484a9ac6896e9","type":"file","file":"PhD-notes/Literature Review/2023 - How much might it cost to decarbonize the power sector - It depends on the metric.md","x":-240,"y":-65,"width":400,"height":170,"color":"5"},
 		{"id":"1d1354b6b80674bf","type":"file","file":"PhD-notes/Literature Review/2026 - Bridging the financial and environmental payback gaps - a life cycle based retrofit framework for net positive university campus buildings.md","x":-240,"y":-280,"width":400,"height":158,"color":"5"},
@@ -13,9 +14,9 @@
 		{"id":"d765fd3315517d96","type":"text","text":"# ~={red}Geothermal=~","x":1180,"y":-65,"width":250,"height":60,"color":"1"},
 		{"id":"efb0202710184121","type":"file","file":"PhD-notes/Literature Review/2026 - Assessing geothermal potential - A rapid workflow for feasibility and cost analysis.md","x":580,"y":257,"width":400,"height":125,"color":"1"},
 		{"id":"80be0a7c0e538be3","type":"file","file":"PhD-notes/Literature Review/2025 - GeoMap Oceania Beta User guide.md","x":580,"y":435,"width":400,"height":105,"color":"1"},
-		{"id":"3c6653ec799984af","x":-790,"y":-73,"width":250,"height":68,"color":"4","type":"text","text":"# ~={green}SPORES research=~"},
-		{"id":"d05dbc2e4efb3b11","x":-1360,"y":23,"width":400,"height":164,"color":"4","type":"file","file":"PhD-notes/Literature Review/2010 - Using modelling to generate alternatives (MGA) to expand our thinking on energy futures.md"},
-		{"id":"4d8a2a418e861023","x":-1360,"y":249,"width":400,"height":142,"color":"4","type":"file","file":"PhD-notes/Literature Review/1979 - The use of optimisation models in public sector planning.md"}
+		{"id":"3c6653ec799984af","type":"text","text":"# ~={green}SPORES research=~","x":-790,"y":-73,"width":250,"height":68,"color":"4"},
+		{"id":"d05dbc2e4efb3b11","type":"file","file":"PhD-notes/Literature Review/2010 - Using modelling to generate alternatives (MGA) to expand our thinking on energy futures.md","x":-1360,"y":23,"width":400,"height":164,"color":"4"},
+		{"id":"4d8a2a418e861023","type":"file","file":"PhD-notes/Literature Review/1979 - The use of optimisation models in public sector planning.md","x":-1360,"y":249,"width":400,"height":142,"color":"4"}
 	],
 	"edges":[
 		{"id":"a800356935fd5ed7","fromNode":"0cd2d357f99ab5ea","fromSide":"left","toNode":"833484a9ac6896e9","toSide":"right"},
