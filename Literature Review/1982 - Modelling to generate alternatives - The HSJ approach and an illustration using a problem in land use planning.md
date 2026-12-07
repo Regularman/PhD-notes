@@ -36,7 +36,9 @@ Ways to allocate relaxation
 - A fixed percentage of the value of that objective function obtained in the first solution
 - A fixed percentage of the possible relaxation for the objective function
 
-## Significance of the dual variable 
+## Significance of the dual variable
+
+The dual variable price on the 
 ## How to measure the difference between variables
 
 Found that the difference diminishes the more iterations go by. We can measure the differences between models through the following method
