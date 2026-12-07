@@ -4,3 +4,4 @@ https://www.jstor.org/stable/2630877?seq=1
 
 - Parametric sensitivities on the existing optimization model
 - Generating planning alternatives at random (difficult in high dimensional cases to land in the feasible location)
+- Obtaining alternative optima (if they exist as in linear programming problems with degenerate solutions)
