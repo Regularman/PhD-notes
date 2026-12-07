@@ -42,6 +42,8 @@ Found that the difference diminishes the more iterations go by. We can measure t
 
 - Visual inspection of the different decision variables
 - Variance and differences based on an unmodelled metric (in this case environmental objective)
+- Differences as measured by the number of new land uses in regions (number of new basic variables)
+- Differences as measured by changes in the acreage of land use within regions
 ## Sensitivity to different relaxation thresholds
 
 There is an interesting result when relaxing the threshold to 5%, 10%, 20%, and 40% of the available range.
