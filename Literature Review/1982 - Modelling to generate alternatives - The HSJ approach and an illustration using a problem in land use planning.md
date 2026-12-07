@@ -24,8 +24,8 @@ Brill started by finding the maximum and minimum of each objective
 - Conflict
 - Environmental
 - Tax Cost 
-By doing this, Brill commented that some objectives have larger possible values/ranges for different objective functions. This shows that tax cost is not 
+By doing this, Brill commented that some objectives have larger possible values/ranges for different objective functions. This shows that tax cost is not sensitive to changes in the model. Note that the there are 13 zones and 10 land use. Therefore there are $10^{13}$ variables
 
 ![[Screenshot 2026-12-07 125025.png]]
 
-Note that the environmental constraint was the consider i
+Note that the environmental constraint was the consider in the post analysis.  
