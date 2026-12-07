@@ -28,7 +28,7 @@ Italy is modelled as 20 regions grouped further into 6 electricity market biddin
 - The model is then solved using hourly data for a specific weather year, determining the capacity and location of electricity generation, storage, and transmission technology to deploy
 - Note that Calliope, solves for operational and structural constraints in the energy system, with each region considered a node in the energy planning model.
 
-The choice of weighting algorithm matters. This is rather than using integer values of $1$ and $0$ and prevents the weighting scheme from producing similar weights across multiple loc
+The choice of weighting algorithm matters. This is rather than using integer values of $1$ and $0$ and prevents the weighting scheme from producing similar weights across multiple loc::techs. Which will complicate the search for maximally different alternatives. Assigning weights based on capacities is ecpected to penalise more those locations that are fully utilised in the previous iterations, favouring an earlier unlocking of poorly utilised locations. But will this cause additional constraints in the con
 $$w_{ij}^n=w_{ij}^{n-1}+\frac{x_{ij}^{cap,n}}{x_{ij,max}^{cap}}$$
 ## Content/Results
 
