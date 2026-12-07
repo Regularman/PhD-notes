@@ -43,4 +43,6 @@ Found that the difference diminishes the more iterations go by.
 
 ## Sensitivity to different relaxation thresholds
 
-There is an interesting result when
+There is an interesting result when relaxing the threshold to 5%, 10%, 20%, and 40% of the available range.
+
+![[Screenshot 2026-12-07 150849.png]]
