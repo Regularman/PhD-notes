@@ -1,5 +1,6 @@
 https://www.jstor.org/stable/2630877?seq=1
 
+This paper provides a toy problem to the application of the HSJ algorithm
 # Alternatives to MGA 
 
 - Parametric sensitivities on the existing optimization model
@@ -12,6 +13,7 @@ https://www.jstor.org/stable/2630877?seq=1
 
 ## Stopping condition for the HSJ algorithm
 
-## Different initial solutiont
+## Different initial solution
 
 The entire procedure can be started by using a different initial solution
+
