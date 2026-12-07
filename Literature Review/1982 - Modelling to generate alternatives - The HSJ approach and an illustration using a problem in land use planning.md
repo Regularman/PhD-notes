@@ -46,6 +46,6 @@ Found that the difference diminishes the more iterations go by.
 There is an interesting result when relaxing the threshold to 5%, 10%, 20%, and 40% of the available range.
 
 It can be seen that a large relaxation does not necessarily translate to more optimal solutions. Indeed, in the first timestep, it is able to find a more different solution (more number of new basic (non zero) variables), However, this also means its has less flexibility for later solutions.
-- Conversely, 5% case have less variation initiall
+- Conversely, 5% case have less variation initially, but more HSJ solutions, each with smaller variations.
 
 ![[Screenshot 2026-12-07 150849.png]]
