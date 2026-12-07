@@ -44,7 +44,7 @@ The dual variable price on the objective function reveals if the resource is in 
 
 ![[Screenshot 2026-12-07 152843.png]]
 
-Further, this shows that the travel time and conflict constraints are binding constraints, while tax cost is a abundant resource. The travel time and conflict constraint can be further relaxed to get more
+Further, this shows that the travel time and conflict constraints are binding constraints, while tax cost is a abundant resource. The travel time and conflict constraint can be further relaxed to get more different solutions. 
 ## How to measure the difference between variables
 
 Found that the difference diminishes the more iterations go by. We can measure the differences between models through the following method
