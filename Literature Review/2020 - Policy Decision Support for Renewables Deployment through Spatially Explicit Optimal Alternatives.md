@@ -34,7 +34,7 @@ What is the weighting that allows us to find the maximal number of SPORE alterna
 
 $$w_{ij}^n=w_{ij}^{n-1}+\frac{x_{ij}^{cap,n}}{x_{ij,max}^{cap}}$$
 
-This disc
+This discussion of weighting function is not rigorously stepped through.
 ## Content/Results
 
 An example where cost optimality conflicts with physical constraints and social barriers
