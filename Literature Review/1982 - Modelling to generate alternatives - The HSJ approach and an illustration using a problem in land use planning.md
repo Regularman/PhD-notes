@@ -9,3 +9,5 @@ https://www.jstor.org/stable/2630877?seq=1
 - Branch and bound algorithms (again cannot guarantee maximal difference)
 - Random starting points to find local optima (only works if there are local optima
 - Using different representations of the problem is largely unexplored but difficult to generalise.
+
+## Stopping condition for the HSJ algorithm
