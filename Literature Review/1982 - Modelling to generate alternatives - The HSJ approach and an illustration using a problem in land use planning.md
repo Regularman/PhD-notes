@@ -36,6 +36,7 @@ Ways to allocate relaxation
 - A fixed percentage of the value of that objective function obtained in the first solution
 - A fixed percentage of the possible relaxation for the objective function
 
+## Significance of the dual variable 
 ## How to measure the difference between variables
 
 Found that the difference diminishes the more iterations go by. We can measure the differences between models through the following method
@@ -44,6 +45,7 @@ Found that the difference diminishes the more iterations go by. We can measure t
 - Variance and differences based on an unmodelled metric (in this case environmental objective)
 - Differences as measured by the number of new land uses in regions (number of new basic variables)
 - Differences as measured by changes in the acreage of land use within regions
+- Differences as measured by changes in the HSJ objective function
 ## Sensitivity to different relaxation thresholds
 
 There is an interesting result when relaxing the threshold to 5%, 10%, 20%, and 40% of the available range.
