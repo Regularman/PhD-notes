@@ -21,7 +21,7 @@ In addition to cost, the SPORE solutions are compared based on their
 - renewable energy overcapacity
 
 The SPORES method ensures ~={green}maximally=~ different from the cost optimal solution, within a $5,10,20\%$ cost margin of the cost optimal case.
-
+- Weights of 
 ## Problem formulation
 
 
