@@ -41,4 +41,6 @@ Ways to allocate relaxation
 Found that the difference diminishes the more iterations go by.
 
 
-## Sensitivity to different relaxation
+## Sensitivity to different relaxation thresholds
+
+There is an interesting result when
