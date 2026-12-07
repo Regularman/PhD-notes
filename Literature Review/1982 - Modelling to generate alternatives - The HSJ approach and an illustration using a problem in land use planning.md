@@ -27,3 +27,5 @@ Brill started by finding the maximum and minimum of each objective
 By doing this, Brill commented that some objectives have larger possible values/ranges for different objective functions. This shows that tax cost is not 
 
 ![[Screenshot 2026-12-07 125025.png]]
+
+Note that the environmental constraint was the 
