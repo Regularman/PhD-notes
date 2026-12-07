@@ -17,3 +17,11 @@ This paper provides a toy problem to the application of the HSJ algorithm
 
 The entire procedure can be started by using a different initial solution
 
+## Toy problem
+
+Brill started by finding the maximum and minimum of each objective 
+- Travel time
+- Conflict
+- Environmental
+- Tax Cost 
+By doing this, Brill commented that 
