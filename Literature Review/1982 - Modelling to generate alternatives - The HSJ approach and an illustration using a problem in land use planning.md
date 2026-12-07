@@ -39,3 +39,6 @@ Ways to allocate relaxation
 ## How to measure the difference between variables
 
 Found that the difference diminishes the more iterations go by.
+
+
+## Sensitivity to different relaxation
