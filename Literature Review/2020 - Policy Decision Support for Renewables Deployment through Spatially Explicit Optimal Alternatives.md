@@ -25,7 +25,7 @@ The SPORES method ensures ~={green}maximally=~ different from the cost optimal s
 ## Problem formulation
 
 Italy is modelled as 20 regions grouped further into 6 electricity market bidding zones
-- The model is then solved u
+- The model is then solved using hourly data for a specific weather year, determining the capacity and location of electricity generation, storage, and transmission technology to deploy
 ## Content/Results
 
 An example where cost optimality conflicts with physical constraints and social barriers
