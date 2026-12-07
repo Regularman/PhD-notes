@@ -38,7 +38,7 @@ Ways to allocate relaxation
 
 ## How to measure the difference between variables
 
-Found that the difference diminishes the more iterations go by.
+Found that the difference diminishes the more iterations go by. We can measure the differences between models through the following method
 
 
 ## Sensitivity to different relaxation thresholds
