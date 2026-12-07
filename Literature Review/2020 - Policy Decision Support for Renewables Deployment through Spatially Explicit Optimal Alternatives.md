@@ -21,10 +21,11 @@ In addition to cost, the SPORE solutions are compared based on their
 - renewable energy overcapacity
 
 The SPORES method ensures ~={green}maximally=~ different from the cost optimal solution, within a $5,10,20\%$ cost margin of the cost optimal case.
-- Weights of 
+- Weights of these pre-explored combinations proportional to their utilization of available expansion potential
 ## Problem formulation
 
-
+Italy is modelled as 20 regions grouped further into 6 electricity market bidding zones
+- The model is then solved u
 ## Content/Results
 
 An example where cost optimality conflicts with physical constraints and social barriers
