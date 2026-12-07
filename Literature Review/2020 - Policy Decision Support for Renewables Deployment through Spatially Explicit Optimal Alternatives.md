@@ -3,7 +3,6 @@ https://www.cell.com/joule/fulltext/S2542-4351(20)30348-2
 
 ~={red}Spatially explicit=~ application of neat optimal solutions.
 
-
 Highlights that cost optimal solutions are restrictive, and an increased willingness to pay can lead to energy systems that are more resilient to sensitivities and varied operating conditions. Through the application of SPORES modelling, Lombardi is able to the technologies that are must haves (PV) or hard to replace (bioenergy for instance).
 - More potential options means that were are exploring the design space more effectively
 
@@ -22,6 +21,10 @@ In addition to cost, the SPORE solutions are compared based on their
 - renewable energy overcapacity
 
 The SPORES method ensures ~={green}maximally=~ different from the cost optimal solution, within a $5,10,20\%$ cost margin of the cost optimal case.
+
+## Problem formulation
+
+
 ## Content/Results
 
 An example where cost optimality conflicts with physical constraints and social barriers
