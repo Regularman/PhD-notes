@@ -26,6 +26,7 @@ The SPORES method ensures ~={green}maximally=~ different from the cost optimal s
 
 Italy is modelled as 20 regions grouped further into 6 electricity market bidding zones
 - The model is then solved using hourly data for a specific weather year, determining the capacity and location of electricity generation, storage, and transmission technology to deploy
+- Note that Calliope, solves for operational and structural constraints in the energy system, with each region considered a node in the energy planning model.
 ## Content/Results
 
 An example where cost optimality conflicts with physical constraints and social barriers
