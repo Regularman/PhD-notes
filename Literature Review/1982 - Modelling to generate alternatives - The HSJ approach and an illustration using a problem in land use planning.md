@@ -37,3 +37,5 @@ Ways to allocate relaxation
 - A fixed percentage of the possible relaxation for the objective function
 
 ## How to measure the difference between variables
+
+Found that the difference diminishes the more iterations go by.
