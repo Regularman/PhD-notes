@@ -50,3 +50,5 @@ It can be seen that a large relaxation does not necessarily translate to more op
 - This shows that lax targets could be used to obtain a few solutions with large differences and strict targets could be used to obtain many solutions with relatively small differences
 
 ![[Screenshot 2026-12-07 150849.png]]
+
+Alternatively, you can maximize the sum of the variables of the non basic variables in the last solutions
