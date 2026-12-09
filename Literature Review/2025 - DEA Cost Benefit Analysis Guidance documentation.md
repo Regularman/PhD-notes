@@ -193,3 +193,7 @@ The report highlights that these uncertainties should be explored through
 
 The report highlights that a lot of things are hard to monetize (or controversial to do so).
 - Health or mortality impacts (how do you put a price tag on a human life)
+- Aesthetics and place identity
+- Biodiversity and ecosystem integrity
+- Energy poverty and basic needs
+- Security and resilience
