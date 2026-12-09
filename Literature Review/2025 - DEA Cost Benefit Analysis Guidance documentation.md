@@ -184,4 +184,6 @@ CBA through metrics such as LCOE or the NPV are biased against energy poor house
 - RES deployment, electrification pace, power mix, network constraints, fuel import dependence
 - Discount rates, macroeconomic shocks and access to finance
 
-The report highlights that these uncertainties should be explored through sensitivity analysis. However, you cannot a
+The report highlights that these uncertainties should be explored through sensitivity analysis. However, you cannot account for structural uncertainties through this method.
+
+Otherwise, you can 
