@@ -166,5 +166,5 @@ The report highlights 3 ways to think about costs
 
 ## Distributional inequality and how to account for it in CBA
 
-CBA through metrics such as LCOE or the NPV are biased against energy poor households, which are less insulated or use more inefficient technologies. Therefore, disadvantaged households often need twice the subsidies to achieve similar levels of EE. Further, households in embedded networks cannot invest in energy efficien
+CBA through metrics such as LCOE or the NPV are biased against energy poor households, which are less insulated or use more inefficient technologies. Therefore, disadvantaged households often need twice the subsidies to achieve similar levels of EE. Further, households in embedded networks cannot invest in energy efficiency measures and landlords do not see benefits from energy efficiency. Therefore, energy efficiency projects in these networks relies on goodwill of the landlrods.
 - Subsidies can ring 
