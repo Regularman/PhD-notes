@@ -170,7 +170,7 @@ CBA through metrics such as LCOE or the NPV are biased against energy poor house
 - Subsidies can ringfence for energy poor communities
 - Add multi-criteria analysis or contextualise NPV under the energy poverty quantifier.
 
-#### Map of key uncertainties
+## Map of key uncertainties
 
 - Market and price
 - Technology cost and performace
@@ -181,4 +181,7 @@ CBA through metrics such as LCOE or the NPV are biased against energy poor house
 	- utilisation rates
 - Demand and behavioural
 - Policy and regulation such as carbon pricing or phase out dates
-- RES 
+- RES deployment, electrification pace, power mix, network constraints, fuel import dependence
+- Discount rates, macroeconomic shocks and access to finance
+
+The report highlights that these uncertainties should be explored through sensitivity analysis. However, you cannot a
