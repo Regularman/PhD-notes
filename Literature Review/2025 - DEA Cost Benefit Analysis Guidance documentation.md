@@ -187,4 +187,9 @@ CBA through metrics such as LCOE or the NPV are biased against energy poor house
 The report highlights that these uncertainties should be explored through 
 - Sensitivity analysis. However, you cannot account for structural uncertainties through this method.
 - Otherwise, you can do stochastic optimisation, where variables are described through probability distributions
-- Or build specific combinations of scenarios./
+- Or build specific combinations of scenarios.
+
+## Conclusion
+
+The report highlights that a lot of things are hard to monetize (or controversial to do so).
+- Health or mortality impacts (how do you put a price tag on a human life)
