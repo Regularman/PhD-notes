@@ -197,3 +197,6 @@ The report highlights that a lot of things are hard to monetize (or controversia
 - Biodiversity and ecosystem integrity
 - Energy poverty and basic needs
 - Security and resilience
+
+You can quantify these into the analysis through MCDA (multi-criteria decision analysis). By keeping multiple criteria side by side, decision makers can assign explicit weights to reflect priorities.
+- CBA condenses every number into a single number
