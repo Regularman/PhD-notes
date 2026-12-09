@@ -163,3 +163,7 @@ The report highlights 3 ways to think about costs
 	- PyPSA and other energy system model provides planning capacilities. LOOK MORE into this!
 
 ![[Screenshot 2026-12-09 at 12.54.39 pm.png]]
+
+## Distributional inequality and how to account for it in CBA
+
+
