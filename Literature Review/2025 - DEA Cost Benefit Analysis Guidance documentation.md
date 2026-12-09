@@ -200,3 +200,4 @@ The report highlights that a lot of things are hard to monetize (or controversia
 
 You can quantify these into the analysis through MCDA (multi-criteria decision analysis). By keeping multiple criteria side by side, decision makers can assign explicit weights to reflect priorities.
 - CBA condenses every number into a single number
+- We have to be explicit about what MCDA brings to the table and what CBA leaves out
