@@ -166,4 +166,4 @@ The report highlights 3 ways to think about costs
 
 ## Distributional inequality and how to account for it in CBA
 
-
+CBA through metrics such as LCOE or the NPV are biased against energy poor hou
