@@ -46,8 +46,7 @@ Further, MILP problems takes significantly longer than normal LP problems.
 1. Tested in a three dimensional toy problem
 2. An Np dimensional randomised LP generator (From MGA dimensions of $3-1000$ )
 3. Test scenario from the GenX electricity system model
+# Results for the Gen X electricity system
 
-## Problem formulation 
-
-The shape of the optimization problem for energy systems is not at all spherical, as decision variables may take valuyes over several orders of magnitude. 
-# Results
+The shape of the optimization problem for energy systems is not at all spherical, as decision variables may take values over several orders of magnitude. 
+- Even if parameters are the same, the shape of the near optimal feasible regions are very similar.
