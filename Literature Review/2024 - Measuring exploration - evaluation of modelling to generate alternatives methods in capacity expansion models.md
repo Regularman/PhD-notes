@@ -52,3 +52,7 @@ The shape of the optimization problem for energy systems is not at all spherical
 - Even if parameters are the same, the shape of the near optimal feasible regions are very similar.
 
 Variable Min/Max captured larger overall convex hull volume but underperforms with some metrics that are not included in the objective function (transmission, for instance)
+
+#### Using generation variables in objective functions
+
+When generation variables are used in the obejctive functions, they are assigned 
