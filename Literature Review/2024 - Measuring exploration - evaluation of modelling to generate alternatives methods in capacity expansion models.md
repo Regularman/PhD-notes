@@ -30,6 +30,7 @@ The parameters used to quantify the performance of the MGA algorithm is to compa
 
 
 This can be calculated by the VESA (Volume Estimation by Shadow Addition)
+- Traditionally, convex hull volume is determined by the QHull algorithm, which is NP-hard and only tractable for $n=10$. 
 # Experiments
 
 # Results
