@@ -64,3 +64,6 @@ In contrast, MGA using only capacity related decision variables in the objective
 ### Conclusion
 
 Variable Min Max and the random vector can be extended to MILP with no modification, but incurring significantly longer solution time per iteration.
+
+Convergence of the convex hull indicates that the near optimal feasible space is approximately approximated.
+- However, you can outline the convex hull without fully exploring th space
