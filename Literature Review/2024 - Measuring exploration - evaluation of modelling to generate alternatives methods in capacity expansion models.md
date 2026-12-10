@@ -10,3 +10,6 @@ This paper look at the different MGA methods that have been invented since its o
 
 Also further looked at using capacity (which look at the investment, retirement and sizing of generation capacities in each model region) versus generation variables (which looks at the operation decisions in each timestep) in the objective function of the optimization problem.
 
+| Method | Summary                                             | Pros | Cons |
+| ------ | --------------------------------------------------- | ---- | ---- |
+| HSJ    | In each iteration, the HSJ approach explores a vert |      |      |
