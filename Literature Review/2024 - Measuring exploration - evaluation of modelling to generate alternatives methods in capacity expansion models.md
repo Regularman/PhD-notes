@@ -8,7 +8,10 @@ This paper look at the different MGA methods that have been invented since its o
 - Random Vector
 - Modelling All Alternatives
 
-The paper also provides a new ensemble method of optimisation that combines Min/Max with random vector the 
+The paper also provides a new ensemble method of optimisation that combines Min/Max with random vector that allows the best of both worlds. That is
+- Exploration along the principal axis
+- Exploration amongst all MGA variables
+
 Also further looked at using capacity (which look at the investment, retirement and sizing of generation capacities in each model region) versus generation variables (which looks at the operation decisions in each timestep) in the objective function of the optimization problem.
 
 | Method           | Summary                                                                                                                                                                                                                                                                   | Pros                                                                                                                                                                                | Cons                                                                                                                                                                                                                                                                                                                                               |
