@@ -29,7 +29,8 @@ Also further looked at using capacity (which look at the investment, retirement 
 The parameters used to quantify the performance of the MGA algorithm is to compare
 - Run time
 - Increase in convex hull with each iteration
-- uni
+- Unique solutions found and
+- New solution efficiency
 
 
 This can be calculated by the VESA (Volume Estimation by Shadow Addition)
