@@ -49,5 +49,5 @@ Further, MILP problems takes significantly longer than normal LP problems.
 
 ## Problem formulation 
 
-The shape of the optimisation problem for ene
+The shape of the optimization problem for energy systems is not at all spherical, as decision variables may take valuyes over several orders of magnitude. 
 # Results
