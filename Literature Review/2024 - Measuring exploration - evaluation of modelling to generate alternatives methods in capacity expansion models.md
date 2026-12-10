@@ -58,4 +58,5 @@ Variable Min/Max captured larger overall convex hull volume but underperforms wi
 When generation variables are used in the objective functions, they are assigned alternative coefficients unrelated to the actual cost of generation. As a result the optimizer will produce dispatch results that are not consistent with the least cost economic dispatch principles.
 
 In contrast, MGA using only capacity related decision variables in the objective function does not typically change operational objective coefficients.
-- Further, when using capacity variables in the objective function, they typically result in solutions where the budget constraint is binding due to the MGA weight vectors being sufficiently different in angle from the least cost vectors. When this happens, they reduce operational costs to 
+- Further, when using capacity variables in the objective function, they typically result in solutions where the budget constraint is binding due to the MGA weight vectors being sufficiently different in angle from the least cost vectors. When this happens, they reduce operational costs to enable larger variations in the capacity variables. 
+	- Theoretically, it is possible that the MGA ran on capacity variables do not maintain cost optimal dispatch. But this would require
