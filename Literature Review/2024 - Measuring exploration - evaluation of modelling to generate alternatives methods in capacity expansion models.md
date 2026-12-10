@@ -26,8 +26,10 @@ Also further looked at using capacity (which look at the investment, retirement 
 |                  |                                                                                                                                                                                                                                                                           |                                                                                                                                                                                     | Variation of face normal vectors generates vectors that lie between existing extrema . Thus, this generates greater density of vectors in the already searched direction.                                                                                                                                                                          |
 |                  |                                                                                                                                                                                                                                                                           |                                                                                                                                                                                     | MAA attempts to solve this by discarding vectors that are within certain angles of each other. However, in 10 dimensional problems, unique face normal vectors can be generated without difficulty, whcih does not violate the angular constraint by does not add significant convex hull volume.                                                  |
 
-The parameters used to quantify the performance of the MGA algorithm is to
+The parameters used to quantify the performance of the MGA algorithm is to compare
 
+
+This can be calculated by the VESA (Volume Estimation by Shadow Addition)
 # Experiments
 
 # Results
