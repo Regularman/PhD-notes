@@ -39,10 +39,13 @@ This can be calculated by the VESA (Volume Estimation by Shadow Addition)
 - Traditionally, convex hull volume is determined by the QHull algorithm, which is NP-hard and only tractable for $n=10$. 
 - VESA does not represent volume, but increases with proportionately with the convex hull volume. This works by generating all combinatoric pairs of MGA variables and projecting these solutions of the convex hull onto the 2-D subspace. Then summing these areas to give the approximate volume.
 - However, this does not capture variables that lie in the shadow of the convex hull
+
+Further, MILP problems takes significantly longer than normal LP problems.
 # Experiments
 
 1. Tested in a three dimensional toy problem
 2. An Np dimensional randomised LP generator (From MGA dimensions of $3-1000$ )
 3. Test scenario from the GenX electricity system model
 
+## Problem formulation 
 # Results
