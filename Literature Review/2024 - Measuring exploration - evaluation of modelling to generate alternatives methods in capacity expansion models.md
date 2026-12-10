@@ -60,3 +60,7 @@ When generation variables are used in the objective functions, they are assigned
 In contrast, MGA using only capacity related decision variables in the objective function does not typically change operational objective coefficients.
 - Further, when using capacity variables in the objective function, they typically result in solutions where the budget constraint is binding due to the MGA weight vectors being sufficiently different in angle from the least cost vectors. When this happens, they reduce operational costs to enable larger variations in the capacity variables. 
 	- Theoretically, it is possible that the MGA ran on capacity variables do not maintain cost optimal dispatch. But this would require the solution to lie close to the cost optimal solution, which is not feasible.
+
+### Conclusion
+
+Variable Min Max and the random vector can be extended to MILP with no modification, but incurring significantly longer solution time per iteration.
