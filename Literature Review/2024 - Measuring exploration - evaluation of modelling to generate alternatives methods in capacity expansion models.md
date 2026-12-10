@@ -1,0 +1,12 @@
+https://iopscience.iop.org/article/10.1088/2753-3751/ad7d10/pdf
+
+# Contributions 
+
+This paper look at the different MGA methods that have been invented since its origin in 1982 with the Hop Skip Jump approach provided by Brill and Chang et al. These methods are 
+- Hop Skip Jump (HSJ)
+- Variable Min/Max
+- Random Vector
+- Modelling All Alternatives
+
+Also further looked at using capacity (which look at the investment, retirement and sizing of generation capacities in each model region) versus generation variables (which looks at the operation decisions in each timestep) in the objective function of the optimization problem.
+
