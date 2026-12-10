@@ -48,4 +48,6 @@ Further, MILP problems takes significantly longer than normal LP problems.
 3. Test scenario from the GenX electricity system model
 
 ## Problem formulation 
+
+The shape of the optimisation problem for ene
 # Results
