@@ -36,7 +36,7 @@ This can be calculated by the VESA (Volume Estimation by Shadow Addition)
 # Experiments
 
 1. Tested in a three dimensional toy problem
-2. An Np dimensional randomised LP generator (From MGA dimensio)
+2. An Np dimensional randomised LP generator (From MGA dimensions of $3-1000$ )
 3. Test scenario from the GenX electricity system model
 
 # Results
