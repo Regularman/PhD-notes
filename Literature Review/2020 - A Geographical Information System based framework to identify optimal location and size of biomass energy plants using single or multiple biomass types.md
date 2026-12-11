@@ -78,7 +78,7 @@ There were 2865 supply points with availability varying from 35 to 25,30 dry ton
 
 ### Impacts of centralisation
 
-
+The impacts of centralisat
 
 ## Bagasse in the sugar cane industry
 
