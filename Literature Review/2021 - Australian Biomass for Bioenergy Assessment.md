@@ -1,7 +1,7 @@
 https://arena.gov.au/projects/australian-biomass-for-bioenergy-assessment-project/
 
 Created an AREMI (Australian Renewable Energy Mapping Infrastructure), which has been transitioned to the National Map dataset.
-- Note that all project data now resides in Terrira
+- Note that all project data now resides in Terria Map
 
 Biomass does not just include woody residual, but also animal husbandry residue and other horticultural residue.
 
@@ -24,3 +24,4 @@ Addresses the gap in the view of Australian biomass availability. These were mea
 
 Data61 was involved to make data consistent (data provided by states), before delivery to the National Map platform.![[Screenshot 2026-12-11 132432.png]]\
 
+## How to make decisions around whether bioenergy is feasible using this data?
