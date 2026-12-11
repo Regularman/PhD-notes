@@ -82,6 +82,10 @@ The impacts of centralisation onyl looks at increasing competition with the biom
 
 - Decentralised smaller plants enable more effective utilisation of sugarcane waste covering all region in queensland.
 	- However, the impacts of this on the electricity network is not discussed
+
+### Impact of plant capacity
+
+
 ## Bagasse in the sugar cane industry
 
 95% in Queensland with the rest in NSW, Sugar cane farms are highly concentrated in coastal plains and river valleys, giving an average 100t/ha of cane production.
