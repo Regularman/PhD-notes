@@ -9,8 +9,6 @@
 		{"id":"dd6b641faf510173","type":"file","file":"PhD-notes/Literature Review/2019 - 2020-2025 Regulatory Proposal - Attachment 4 - Regulatory Depreciation.md","x":-240,"y":800,"width":400,"height":120,"color":"5"},
 		{"id":"33c2fff964250273","type":"file","file":"PhD-notes/Literature Review/2023 - Commission Delegated Regulation (EU) 2023-1791.md","x":-240,"y":960,"width":400,"height":88,"color":"5"},
 		{"id":"d765fd3315517d96","type":"text","text":"# ~={red}Geothermal=~","x":1180,"y":-65,"width":250,"height":60,"color":"1"},
-		{"id":"efb0202710184121","type":"file","file":"PhD-notes/Literature Review/2026 - Assessing geothermal potential - A rapid workflow for feasibility and cost analysis.md","x":580,"y":257,"width":400,"height":125,"color":"1"},
-		{"id":"80be0a7c0e538be3","type":"file","file":"PhD-notes/Literature Review/2025 - GeoMap Oceania Beta User guide.md","x":580,"y":435,"width":400,"height":105,"color":"1"},
 		{"id":"d05dbc2e4efb3b11","type":"file","file":"PhD-notes/Literature Review/2010 - Using modelling to generate alternatives (MGA) to expand our thinking on energy futures.md","x":-1360,"y":23,"width":400,"height":164,"color":"4"},
 		{"id":"4d8a2a418e861023","type":"file","file":"PhD-notes/Literature Review/1979 - The use of optimisation models in public sector planning.md","x":-1360,"y":249,"width":400,"height":142,"color":"4"},
 		{"id":"8026502ad0e80055","type":"file","file":"PhD-notes/Literature Review/1982 - Modelling to generate alternatives - The HSJ approach and an illustration using a problem in land use planning.md","x":-1360,"y":469,"width":400,"height":131,"color":"4"},
@@ -18,9 +16,12 @@
 		{"id":"ce2e8fe9917b4d38","type":"file","file":"PhD-notes/Literature Review/2025 - DEA Cost Benefit Analysis Guidance documentation.md","x":-240,"y":-760,"width":400,"height":160,"color":"5"},
 		{"id":"0cd2d357f99ab5ea","type":"text","text":"# ~={cyan}Cost=~ ","x":330,"y":-960,"width":250,"height":60,"color":"5"},
 		{"id":"3c6653ec799984af","type":"text","text":"# ~={green}SPORES research=~","x":-760,"y":-950,"width":250,"height":50,"color":"4"},
-		{"id":"2b6027e8f79da7f9","type":"text","text":"# ~={red}Locational Variables=~","x":1520,"y":-964,"width":250,"height":64,"color":"1"},
 		{"id":"e0176ef0bbfe44c8","type":"file","file":"PhD-notes/Literature Review/2024 - Measuring exploration - evaluation of modelling to generate alternatives methods in capacity expansion models.md","x":-1360,"y":-481,"width":400,"height":134,"color":"4"},
-		{"id":"710f490862c7f2f5","x":580,"y":-580,"width":400,"height":120,"type":"file","file":"PhD-notes/Literature Review/2021 - Australian Biomass for Bioenergy Assessment.md"}
+		{"id":"48acf16a0ab35aec","type":"text","text":"# ~={red}Biomass=~","x":1180,"y":-610,"width":250,"height":60,"color":"1"},
+		{"id":"efb0202710184121","type":"file","file":"PhD-notes/Literature Review/2026 - Assessing geothermal potential - A rapid workflow for feasibility and cost analysis.md","x":640,"y":320,"width":400,"height":125,"color":"1"},
+		{"id":"80be0a7c0e538be3","type":"file","file":"PhD-notes/Literature Review/2025 - GeoMap Oceania Beta User guide.md","x":640,"y":498,"width":400,"height":105,"color":"1"},
+		{"id":"710f490862c7f2f5","type":"file","file":"PhD-notes/Literature Review/2021 - Australian Biomass for Bioenergy Assessment.md","x":640,"y":-400,"width":400,"height":120,"color":"1"},
+		{"id":"2b6027e8f79da7f9","type":"text","text":"# ~={red}Locational Variables=~","x":1640,"y":-1160,"width":250,"height":64,"color":"1"}
 	],
 	"edges":[
 		{"id":"a800356935fd5ed7","fromNode":"0cd2d357f99ab5ea","fromSide":"left","toNode":"833484a9ac6896e9","toSide":"right"},
@@ -39,6 +40,8 @@
 		{"id":"9e5999d65dd57dd7","fromNode":"3c6653ec799984af","fromSide":"left","toNode":"8026502ad0e80055","toSide":"right"},
 		{"id":"f2ce1eaf680f70a2","fromNode":"3c6653ec799984af","fromSide":"left","toNode":"d3beb3b1c003fb20","toSide":"right"},
 		{"id":"f23d1c1b8f02e0f4","fromNode":"0cd2d357f99ab5ea","fromSide":"left","toNode":"ce2e8fe9917b4d38","toSide":"right"},
-		{"id":"cc871b43a0cf1bc8","fromNode":"3c6653ec799984af","fromSide":"left","toNode":"e0176ef0bbfe44c8","toSide":"right"}
+		{"id":"cc871b43a0cf1bc8","fromNode":"3c6653ec799984af","fromSide":"left","toNode":"e0176ef0bbfe44c8","toSide":"right"},
+		{"id":"5f3fbf4ceba2058c","fromNode":"2b6027e8f79da7f9","fromSide":"left","toNode":"48acf16a0ab35aec","toSide":"right"},
+		{"id":"39edf01a479bddbe","fromNode":"48acf16a0ab35aec","fromSide":"left","toNode":"710f490862c7f2f5","toSide":"right"}
 	]
 }
