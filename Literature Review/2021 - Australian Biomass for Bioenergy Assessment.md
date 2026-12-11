@@ -26,4 +26,4 @@ Data61 was involved to make data consistent (data provided by states), before de
 
 ## How to make decisions around whether bioenergy is feasible using this data?
 
-[[]]
+[[2020 - A Geographical Information System based framework to identify optimal location and size of biomass energy plants using single or multiple biomass types]]
