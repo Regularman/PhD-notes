@@ -15,4 +15,7 @@ Measures the feasibility through the payback period.
 Addresses the gap in the view of Australian biomass availability. These were measured in
 - Potential annual averages of total residue volumes
 - Estimates of potential minimum and maximum tonne available
-- Infrastructure, 
+- Infrastructure,
+- Land use, and 
+- Population data
+![[Screenshot 2026-12-11 132155.png]]
