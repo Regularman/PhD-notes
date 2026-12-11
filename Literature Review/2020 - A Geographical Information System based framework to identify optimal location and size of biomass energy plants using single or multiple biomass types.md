@@ -10,7 +10,7 @@ It doesn't have to be woody residual. Biomass can be further processed into
 
 The paper highlights that there are a lot of papers that looks at linear programming of the bio-energy generation optimization. The paper suggests the use of GIS to solve spatial decision problems.
 - Particularly, GIS can be integrated into LP frameworks to optimise energy supply chains
-- Seasonal availability of biomass is also important, but where can we get data for this? This study just accounts for this via th
+- Seasonal availability of biomass is also important, but where can we get data for this? This study just accounts for this via multi-source biomass strategies. However, the study does not even quantify the availability of both biomass source and their seasonal variations
 
 GIS based analysis method includes
 - Optimal route
