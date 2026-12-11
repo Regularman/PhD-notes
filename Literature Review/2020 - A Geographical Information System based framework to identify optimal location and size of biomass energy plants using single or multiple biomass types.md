@@ -89,7 +89,7 @@ Increasing plant capacity increased in the travel costs due to the plant having 
 
 ### Increasing the maximum transportation distance
 
-In the reference case, the maximum transportation distance is $100$km. 
+In the reference case, the maximum transportation distance is $100$km. What happens when we increase this threshold to $200km$?
 
 ## Bagasse in the sugar cane industry
 
