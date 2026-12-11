@@ -85,6 +85,7 @@ The impacts of centralisation onyl looks at increasing competition with the biom
 
 ### Impact of plant capacity
 
+Increasing plant capacit increased in the travel costs due to the plant having to go further out to obtain the biomass
 
 ## Bagasse in the sugar cane industry
 
