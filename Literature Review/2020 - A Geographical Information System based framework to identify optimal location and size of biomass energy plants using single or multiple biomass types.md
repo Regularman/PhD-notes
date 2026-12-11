@@ -87,6 +87,10 @@ The impacts of centralisation onyl looks at increasing competition with the biom
 
 Increasing plant capacity increased in the travel costs due to the plant having to go further out to obtain the biomass
 
+### Increasing the maximum transportation distance
+
+In the reference case, the maximum transportation distance is $100$km. 
+
 ## Bagasse in the sugar cane industry
 
 95% in Queensland with the rest in NSW, Sugar cane farms are highly concentrated in coastal plains and river valleys, giving an average 100t/ha of cane production.
