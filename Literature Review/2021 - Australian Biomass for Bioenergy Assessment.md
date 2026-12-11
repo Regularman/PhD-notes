@@ -1,0 +1,13 @@
+https://arena.gov.au/projects/australian-biomass-for-bioenergy-assessment-project/
+
+Created an AREMI (Australian Renewable Energy Mapping Infrastructure), which has been transitioned to the National Map dataset.
+
+Biomass does not just include woody residual, but also animal husbandry residue and other horticultural residue.
+
+The ABBA project collected and collated data on a state by state basis, on the location, volumes and availability of biomass. It is customisable and measured by
+- The types, locations, and volumes of existing biomass resources (Identifying both total and potentially available resources where possible)
+- The types, locations, and volumes of existing bioenergy industries
+- Identification of other relevant spatially based information
+- Land capability for future biomass
+
+Measures the feasibility 
