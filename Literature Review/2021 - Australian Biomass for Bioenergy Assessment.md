@@ -10,4 +10,9 @@ The ABBA project collected and collated data on a state by state basis, on the l
 - Identification of other relevant spatially based information
 - Land capability for future biomass
 
-Measures the feasibility 
+Measures the feasibility through the payback period.
+
+Addresses the gap in the view of Australian biomass availability. These were measured in
+- Potential annual averages of total residue volumes
+- Estimates of potential minimum and maximum tonne available
+- Infrastructure, 
