@@ -76,6 +76,10 @@ Available bagasse was derived from 21 sugar mills.
 
 There were 2865 supply points with availability varying from 35 to 25,30 dry tonnes per year
 
+### Impacts of centralisation
+
+
+
 ## Bagasse in the sugar cane industry
 
 95% in Queensland with the rest in NSW, Sugar cane farms are highly concentrated in coastal plains and river valleys, giving an average 100t/ha of cane production.
