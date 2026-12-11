@@ -78,7 +78,7 @@ There were 2865 supply points with availability varying from 35 to 25,30 dry ton
 
 ### Impacts of centralisation
 
-The impacts of centralisat
+The impacts of centralisation onyl looks at increasing competition with the biomass supply points, and does not look at how it affects the electricity network.
 
 ## Bagasse in the sugar cane industry
 
