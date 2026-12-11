@@ -21,4 +21,5 @@ Addresses the gap in the view of Australian biomass availability. These were mea
 ![[Screenshot 2026-12-11 132155.png]]
 
 
-Data61 was involved to make data consistent (data provided by states), before delivery to the National Map platform.
+Data61 was involved to make data consistent (data provided by states), before delivery to the National Map platform.![[Screenshot 2026-12-11 132432.png]]\
+
