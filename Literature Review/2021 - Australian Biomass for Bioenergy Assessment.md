@@ -25,3 +25,5 @@ Addresses the gap in the view of Australian biomass availability. These were mea
 Data61 was involved to make data consistent (data provided by states), before delivery to the National Map platform.![[Screenshot 2026-12-11 132432.png]]\
 
 ## How to make decisions around whether bioenergy is feasible using this data?
+
+[[]]
