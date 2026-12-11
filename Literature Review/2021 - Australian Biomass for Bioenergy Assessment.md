@@ -1,6 +1,7 @@
 https://arena.gov.au/projects/australian-biomass-for-bioenergy-assessment-project/
 
 Created an AREMI (Australian Renewable Energy Mapping Infrastructure), which has been transitioned to the National Map dataset.
+- Note that all project data now resides in Terrira
 
 Biomass does not just include woody residual, but also animal husbandry residue and other horticultural residue.
 
