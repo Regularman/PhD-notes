@@ -84,8 +84,6 @@ Note that more uncertain values should be flagged and tests.
 
 You can break them down into fiscal and private costs after finding the optimal social costs by looking at the individual cost items.
 
-
-
 ## EE1st principles - performance metrics recommended
 
 #### Decision metric 1
