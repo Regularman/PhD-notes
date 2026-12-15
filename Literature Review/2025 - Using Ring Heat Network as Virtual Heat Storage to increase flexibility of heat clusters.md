@@ -3,7 +3,7 @@ https://ieeexplore-ieee-org.wwwproxy1.library.unsw.edu.au/stamp/stamp.jsp?tp=&ar
 cited by 2
 ## Contribution
 
-Develops an optimal dispatch strategy based on virtual heat storage modelling of a ring heat network to improve heat sharing amongst clusters. The virtual heat storage is an intermediate component that engages in dispatch optimisation, coordinating between small clusters.This enables heat interaction amongst clusters and promotes energy efficiency.
+Develops an optimal dispatch strategy based on virtual heat storage modelling of a ring heat network to improve heat sharing amongst clusters. The virtual heat storage is an intermediate component that engages in dispatch optimisation, coordinating between small clusters. This enables heat interaction amongst clusters and promotes energy efficiency.
 
 The dispatch algorithm has two layers
 - The top layer optimises the dispatch strategy based on VHS storage parameters
