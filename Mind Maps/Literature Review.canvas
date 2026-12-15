@@ -15,7 +15,7 @@
 		{"id":"a7ef96254e4145d4","type":"text","text":"# ~={purple} Design of Heating Networks=~\n","x":-6163,"y":-2440,"width":396,"height":62,"color":"6"},
 		{"id":"2352bd83f5699f28","type":"text","text":"# ~={purple}Modelling Techniques=~\n","x":-6435,"y":-2169,"width":314,"height":69,"color":"6"},
 		{"id":"378061b4620320ff","type":"text","text":"# ~={purple}Topography=~","x":-7008,"y":-2258,"width":250,"height":60,"color":"6"},
-		{"id":"65f3520a1cf42dcc","type":"file","file":"PhD-notes/Literature Review/2017 - Optimal Placement of A Heat Pump in An Integrated  Power and Heat Energy System.md","x":-7480,"y":-2040,"width":400,"height":181,"color":"6"},
+		{"id":"65f3520a1cf42dcc","type":"file","file":"PhD-notes/Literature Review/2017 - Optimal Placement of A Heat Pump in An Integrated  Power and Heat Energy System.md","x":-7480,"y":-2100,"width":400,"height":241,"color":"6"},
 		{"id":"85259a401937c2c4","type":"file","file":"PhD-notes/Literature Review/2021 - Life Cycle Assessment of District Heating Systems in Europe - Case Studies and Recommendations.md","x":-4678,"y":-2440,"width":400,"height":124,"color":"4"},
 		{"id":"3d883f1f28782585","type":"file","file":"PhD-notes/Literature Review/2021 - Synthesis and assessment of biogas-centered agricultural eco-industrial park in British Columbia.md","x":-3307,"y":-2628,"width":400,"height":188,"color":"4"},
 		{"id":"d48b6c74b5c5bf39","type":"file","file":"PhD-notes/Literature Review/2025 - Environmental and Economic Benefits of Waste Heat Recovery as a Symbiotic Scenario in Sweden.md","x":-3307,"y":-2825,"width":400,"height":148,"color":"4"},
@@ -160,7 +160,6 @@
 		{"id":"d84db878103b3ec8","type":"file","file":"PhD-notes/Literature Review/2020 - Reliability segment design in single-source district heating networks based on valve network models.md","x":-7488,"y":-3352,"width":400,"height":125,"color":"6"},
 		{"id":"86b6711ce67b2eaf","type":"file","file":"PhD-notes/Literature Review/2019 - Decoupling Debunked - Evidence and Arguments against Green Growth as a sole strategy for sustainability.md","x":-7920,"y":-2496,"width":400,"height":204,"color":"6"},
 		{"id":"b127a90f32f45513","type":"file","file":"PhD-notes/Literature Review/2015 - Reducing energy demand - A review of issues, challenges and approaches.md","x":-7920,"y":-2256,"width":400,"height":156,"color":"6"},
-		{"id":"f853cf8f5fd55a8a","type":"file","file":"PhD-notes/Literature Review/2015 - Integrating Planning Support Systems and Multicriteria Evaluation for Energy Facility Site Suitability Evaluation.md","x":-7480,"y":-1215,"width":400,"height":185,"color":"6"},
 		{"id":"ceb0e2e750677ab7","type":"file","file":"PhD-notes/Literature Review/2020 - Policy Decision Support for Renewables Deployment through Spatially Explicit Optimal Alternatives.md","x":-7480,"y":-998,"width":400,"height":165,"color":"6"},
 		{"id":"118d191432a6aa96","type":"text","text":"# ~={cyan}Technology projection methodologies=~","x":-5521,"y":-146,"width":250,"height":116,"color":"5"},
 		{"id":"a669ce3ae1580433","type":"text","text":"# ~={red}Climate and emissions modelling=~","x":-8364,"y":69,"width":324,"height":110,"color":"1"},
@@ -192,7 +191,8 @@
 		{"id":"d078185e51ad0751","type":"file","file":"PhD-notes/Literature Review/2026 - Technology configurations for decarbonizing residential heat supply through district heating and implications for the electricity network.md","x":-5600,"y":-4880,"width":400,"height":203,"color":"6"},
 		{"id":"9760a039016c0b98","type":"file","file":"PhD-notes/Literature Review/2025 - Optimisation of energy allocation and waste heat recovery configuration for multi-energy flow systems of industrial parks.md","x":-3307,"y":-3074,"width":400,"height":194,"color":"4"},
 		{"id":"7f6faf0b4d63c979","type":"file","file":"PhD-notes/Literature Review/2021 - Identification of key performance indicators and complimentary load profiles for 5th generation district energy networks.md","x":-6558,"y":-3587,"width":400,"height":136,"color":"6"},
-		{"id":"2b9221c87c934228","type":"file","file":"PhD-notes/Literature Review/2014 - Optimal planning of energy hubs in interconnected energy systems - a case study for natural gas and electricity.md","x":-5600,"y":-5100,"width":400,"height":170,"color":"6"}
+		{"id":"2b9221c87c934228","type":"file","file":"PhD-notes/Literature Review/2014 - Optimal planning of energy hubs in interconnected energy systems - a case study for natural gas and electricity.md","x":-5600,"y":-5100,"width":400,"height":170,"color":"6"},
+		{"id":"f853cf8f5fd55a8a","type":"file","file":"PhD-notes/Literature Review/2015 - Integrating Planning Support Systems and Multicriteria Evaluation for Energy Facility Site Suitability Evaluation.md","x":-7480,"y":-1260,"width":400,"height":213,"color":"6"}
 	],
 	"edges":[
 		{"id":"4e3c59cabf3d1803","fromNode":"23345aa8dc41a8b5","fromSide":"bottom","toNode":"e6b10110bd1e4c0e","toSide":"top"},
