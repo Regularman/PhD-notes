@@ -1,6 +1,6 @@
 
 https://www.sciencedirect.com/science/article/pii/S0360544209004216
-
+Problem formulation is given in Curti et al. 2000.
 ## Contribution
 
 Uses a multi-objective and multi-modal evolutionary algorithm to facilitate the design and planning of a district heating network mased on a combination of decentralised and centralised heat pump, combined with onsite cogeneration.
