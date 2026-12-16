@@ -53,3 +53,6 @@ The fitness evaluation is done through the Bender's decomposition of the master 
 - The second criteria, which uses the results of the pre-optimisation, is the evaluation of t he annuity and annual CO2 equivalent emissions. (~={red}But why do this when operation and technology selection will affect the overall metric?=~)
 These relationships are inherently non-linear
 ![[Screenshot 2026-12-16 115127.png]]
+
+Pareto efficiency to be used as a selectio crtieria
+- non domin
