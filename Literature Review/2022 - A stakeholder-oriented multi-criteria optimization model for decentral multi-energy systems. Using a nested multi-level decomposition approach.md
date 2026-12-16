@@ -1,4 +1,4 @@
-![[Screenshot 2026-12-16 115127.png]]https://arxiv.org/pdf/2204.06545
+![[Screenshot 2026-12-16 115127.png]]![[Screenshot 2026-12-16 115127.png]]https://arxiv.org/pdf/2204.06545
 
 ## Context
 
@@ -50,4 +50,5 @@ Starts with pre-existing genes and predefined chromosomes.
 
 The fitness evaluation is done through the Bender's decomposition of the master problem.
 - The first is a pre-calculation of the maximum mass flow per DHN pipe section to find a suitable dimensioning of pipes and to derive respective grid loss (Only the heat size of the system is considered)
-- 
+These relationships are inherently non-linear
+![[Screenshot 2026-12-16 115127.png]]
