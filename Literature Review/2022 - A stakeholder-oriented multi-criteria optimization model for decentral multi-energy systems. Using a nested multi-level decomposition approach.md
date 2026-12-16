@@ -68,3 +68,5 @@ Adaptive mechanism is the adjustment of recombination and mutation probabilities
 
 Elitism (how to choose who passes on their genes)
 - Always adopt the best candidate solution to guarantee an upperbound for the worst best solution per generation
+- Each generation always store the best candidate so far, but the candidates are only transferred to the population if stagnation occurs. This limits the potential solution space to a lesser extent than in case 1.
+- Determining a new population only on the basis of the current best individuals (pareto front)
