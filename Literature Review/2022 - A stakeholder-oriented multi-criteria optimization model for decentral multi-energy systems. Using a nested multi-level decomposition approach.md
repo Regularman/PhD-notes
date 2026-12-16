@@ -88,6 +88,6 @@ How is convergence determined?
 - Inner loop convergence and outer loop convergence are determined through the gap between z, the operational cost of the multi-building coordination, and the shadow price of residuals. This is the actual cost of operation for the system, with technology configuration given in the master problem.
 
 The Lambda methods are updated using the resilient backpropagation method, searching for the optimal coordination price, by stepping up or down the price through normal gradient method.
-- This lambda is optimised as the price signal to zero residual 
+- This lambda is optimised as the price signal to zero residual production.
 
 
