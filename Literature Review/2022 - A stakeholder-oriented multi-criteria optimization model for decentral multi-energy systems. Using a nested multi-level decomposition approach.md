@@ -76,5 +76,5 @@ Elitism (how to choose who passes on their genes)
 
 ## Lagrange Relaxation
 
-Lagrange relaxation allows for 
+Relaxation means that we are movin
 
