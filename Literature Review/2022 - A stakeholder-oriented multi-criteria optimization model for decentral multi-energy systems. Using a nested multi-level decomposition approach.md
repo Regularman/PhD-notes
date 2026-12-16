@@ -86,4 +86,6 @@ This Lagrange relaxation problem exists within the subproblem of the bender's de
 
 How is convergence determined?
 
+The Lambda methods are updated using the resilient backpropagation method, searching for the optimal coordint
+
 
