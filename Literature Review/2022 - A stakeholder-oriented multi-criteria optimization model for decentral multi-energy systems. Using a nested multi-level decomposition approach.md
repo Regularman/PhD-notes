@@ -86,6 +86,6 @@ This Lagrange relaxation problem exists within the subproblem of the bender's de
 
 How is convergence determined?
 
-The Lambda methods are updated using the resilient backpropagation method, searching for the optimal coordination price, by stepp
+The Lambda methods are updated using the resilient backpropagation method, searching for the optimal coordination price, by stepping up or down the price through normal gradient method.
 
 
