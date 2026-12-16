@@ -41,4 +41,5 @@ Expenditure of energy investment and operations $TOTEX^{ANN}$ and the climate im
 
 ## First stage (Genetic algorithm)
 
-Decision variables being pipelines and households that are connected
+Decision variables being pipelines and households that are connected.
+- However, genetic defects can occur where the DHN is interrupted by a random mutation. This can be repaired by a repair function (which can be implemented equivalently through a penalty cost function as part of the fitness evaluation)
