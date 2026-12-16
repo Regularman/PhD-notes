@@ -43,3 +43,9 @@ Expenditure of energy investment and operations $TOTEX^{ANN}$ and the climate im
 
 Decision variables being pipelines and households that are connected.
 - However, genetic defects can occur where the DHN is interrupted by a random mutation. This can be repaired by a repair function (which can be implemented equivalently through a penalty cost function as part of the fitness evaluation)
+
+Buildings are available as a georeferenced format
+
+Starts with pre-existing genes and predefined chromosomes. 
+
+The fitness evaluation is done through the Bender's decomposition of the master problem.
