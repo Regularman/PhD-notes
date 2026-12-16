@@ -56,5 +56,5 @@ These relationships are inherently non-linear
 
 Pareto efficiency to be used as a selection criteria. Pareto dominance is where one metric is at least as good as another across every criterion and strictly better in at least 1.
 - non dominance sort and tournament selection
-- crowd distancing is used to determine between individual in the same rank based on fitness. This measures the diversity within a population, by assuming proximity of solution fitness to all adjacent solution fitness.
+- crowd distancing is used to determine between individual in the same rank based on fitness. This measures the diversity within a population, by assuming proximity of solution fitness to all adjacent solution fitness. The individual with the higher CD value is chosen to maximal diverity and prevent convergence to a local optima.
 - 
