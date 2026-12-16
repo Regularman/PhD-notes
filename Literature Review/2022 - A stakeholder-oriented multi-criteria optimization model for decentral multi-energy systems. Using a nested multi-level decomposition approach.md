@@ -55,4 +55,4 @@ These relationships are inherently non-linear
 ![[Screenshot 2026-12-16 115127.png]]
 
 Pareto efficiency to be used as a selectio crtieria
-- non domin
+- non dominance sort and tournament selection
