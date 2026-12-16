@@ -85,7 +85,7 @@ In this energy system problem, it is the constraint of energy conservation betwe
 This Lagrange relaxation problem exists within the subproblem of the bender's decomposition of the original linearisation problem.
 
 How is convergence determined?
-
+- Inner loop convergence and outer loop convergence are determined through the gap between z, the ope
 The Lambda methods are updated using the resilient backpropagation method, searching for the optimal coordination price, by stepping up or down the price through normal gradient method.
 
 
