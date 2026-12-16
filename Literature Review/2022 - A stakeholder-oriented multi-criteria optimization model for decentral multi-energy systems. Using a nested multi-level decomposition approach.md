@@ -1,0 +1,44 @@
+https://arxiv.org/pdf/2204.06545
+
+## Context
+
+To develop a sustainable energy system, the reduction of primary and end energy consumption are essential
+- Retrofitting building stock,
+- New heat and electricity supply technology 
+- Energy storage systems
+
+DMES further offer building and cross sector efficiency on a larger but local scale. Flexibility in operation allows for more efficient use of energy across different energy vectors.
+- Introduces this idea of energy democracy, where people are more in charge of their energy supply. This can eb seen in the concepts of renewable energy economies, linked energy sharing
+
+The coverage of Energy System Optimisation Models (ESOM) includes
+- spaitial ressolution
+- tempoeral resolution
+- time horizon
+- sectoral coverage
+- network coverage
+- technical coverahe
+- market and service coverage (ancillary, self consumption, energy sharing.)
+
+## Contribution
+
+The model combines centralised technology selection optimisation with operation optimisation on the customer side.
+
+Hierachal algorithm: Nested multilevel decomposition approach is chosen that separates the problem in the time and system (spatial) domain.
+- 1st stage: Expansion decisions for the routing of the DHN is determined using a genetic algorithm.
+- 2nd stage: Technology expansion takes place from the second stage, being the Master problem of a Benders decomposition approach for a MILP.
+- 3rd stage: Optimisation of operation in a Benders subproblem. This can be further decomposed through Lagrange relaxations in case of cross building operations.
+
+Market signals are important to coordinate customer behaviour.
+- conventional supply contracts,
+- self consumption of electricity
+- Feed in of electricity
+
+The model looks at this market degree of freedom.
+
+## Objective function
+
+Expenditure of energy investment and operations $TOTEX^{ANN}$ and the climate impact measured in annual CO2 on the full life cycle of assets (from raw material, production, composition, and tracsport/recycling)
+
+## First stage (Genetic algorithm)
+
+Decision variables being pipelines and households that are connected
