@@ -71,8 +71,10 @@ Elitism (how to choose who passes on their genes)
 - Each generation always store the best candidate so far, but the candidates are only transferred to the population if stagnation occurs. This limits the potential solution space to a lesser extent than in case 1.
 - Determining a new population only on the basis of the current best individuals (pareto front). However, the exclusive entrainment of the elite can lead to convergence in the local optimum.
 
+![[Screenshot 2026-12-16 170610.png]]
 ## Bender's decomposition
 
 ## Lagrange Relaxation
 
 Lagrange relaxation allows for 
+
