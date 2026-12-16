@@ -54,5 +54,5 @@ The fitness evaluation is done through the Bender's decomposition of the master 
 These relationships are inherently non-linear
 ![[Screenshot 2026-12-16 115127.png]]
 
-Pareto efficiency to be used as a selectio crtieria
+Pareto efficiency to be used as a selection criteria. Pareto dominance is where one metric is at least as good as another across every criterion and strictly better in at least 1.
 - non dominance sort and tournament selection
