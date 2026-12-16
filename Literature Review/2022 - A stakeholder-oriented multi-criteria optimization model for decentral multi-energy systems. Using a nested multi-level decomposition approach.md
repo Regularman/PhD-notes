@@ -67,3 +67,4 @@ Adaptive mechanism is the adjustment of recombination and mutation probabilities
 - As the number of generation that have stalled is increases, the mutation and recombination probability also increases.
 
 Elitism (how to choose who passes on their genes)
+- Always adopt the best candidate solution to guarantee an upperbound for the worst best solution per generation
