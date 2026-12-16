@@ -49,3 +49,5 @@ Buildings are available as a georeferenced format
 Starts with pre-existing genes and predefined chromosomes. 
 
 The fitness evaluation is done through the Bender's decomposition of the master problem.
+- The first is a pre-calculation of the maximum mass flow per DHN pipe section to find a suitable dimensioning of pipes and to derive respective grid loss (Only the heat size of the system is considered)
+- 
