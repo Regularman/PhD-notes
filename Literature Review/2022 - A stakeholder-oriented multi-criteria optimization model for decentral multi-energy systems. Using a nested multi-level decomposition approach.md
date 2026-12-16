@@ -60,5 +60,7 @@ Pareto efficiency to be used as a selection criteria. Pareto dominance is where 
 
 Tabu search is done so that candidates are not allowed to be used chain after it has been examined.
 
-Simulated annealinh is a local search procedure that accepts a bad individual in the neat vicinity of the best individual based on probability based acceptance to leave the local optima. This is only switched on after no improvements is seen after several generation (stalling or stagnating)
-- A new candidate is introduced that is not the best candidate, determined probabilitically.
+Simulated annealing is a local search procedure that accepts a bad individual in the neat vicinity of the best individual based on probability based acceptance to leave the local optima. This is only switched on after no improvements is seen after several generation (stalling or stagnating)
+- A new candidate is introduced that is not the best candidate, determined probabilistically.
+
+Adaptive mechanism is the adjustment of recombination and mutation probabilities based on stalling degree
