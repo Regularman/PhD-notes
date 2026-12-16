@@ -50,6 +50,6 @@ Starts with pre-existing genes and predefined chromosomes.
 
 The fitness evaluation is done through the Bender's decomposition of the master problem.
 - The first is a pre-calculation of the maximum mass flow per DHN pipe section to find a suitable dimensioning of pipes and to derive respective grid loss (Only the heat size of the system is considered)
-- The second criteria, which uses the results of the pre-optimisation, is the evaluation of t he annuity and annual CO2 equaivalent
+- The second criteria, which uses the results of the pre-optimisation, is the evaluation of t he annuity and annual CO2 equivalent emissions. (~={red}But why do this when operation and technology selection will affect the overall metric?=~)
 These relationships are inherently non-linear
 ![[Screenshot 2026-12-16 115127.png]]
