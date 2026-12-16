@@ -78,5 +78,7 @@ Elitism (how to choose who passes on their genes)
 
 Relaxation means that we are moving the hardest complicating constraints into the objective function with a penalty, rather than forcing those constraints to hold strictly.
 
-In this energy system problem, it is the constraint that the energy 
+In this energy system problem, it is the constraint of energy conservation between mutliple buildings.
+
+![[Screenshot 2026-12-16 172504.png]]
 
