@@ -72,3 +72,7 @@ Elitism (how to choose who passes on their genes)
 - Determining a new population only on the basis of the current best individuals (pareto front). However, the exclusive entrainment of the elite can lead to convergence in the local optimum.
 
 ## Bender's decomposition
+
+## Lagrange Relaxation
+
+Lagrange relaxation allows for 
