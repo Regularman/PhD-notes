@@ -1,4 +1,4 @@
-![[Screenshot 2026-12-16 115127.png]]![[Screenshot 2026-12-16 115127.png]]https://arxiv.org/pdf/2204.06545
+https://arxiv.org/pdf/2204.06545
 
 ## Context
 
@@ -16,7 +16,7 @@ The coverage of Energy System Optimisation Models (ESOM) includes
 - time horizon
 - sectoral coverage
 - network coverage
-- technical coverahe
+- technical coverage
 - market and service coverage (ancillary, self consumption, energy sharing.)
 
 ## Contribution
@@ -28,7 +28,7 @@ Hierachal algorithm: Nested multilevel decomposition approach is chosen that sep
 - 2nd stage: Technology expansion takes place from the second stage, being the Master problem of a Benders decomposition approach for a MILP.
 - 3rd stage: Optimisation of operation in a Benders subproblem. This can be further decomposed through Lagrange relaxations in case of cross building operations.
 
-Market signals are important to coordinate customer behaviour.
+Market signals are important to coordinate customer behavior.
 - conventional supply contracts,
 - self consumption of electricity
 - Feed in of electricity
@@ -37,7 +37,7 @@ The model looks at this market degree of freedom.
 
 ## Objective function
 
-Expenditure of energy investment and operations $TOTEX^{ANN}$ and the climate impact measured in annual CO2 on the full life cycle of assets (from raw material, production, composition, and tracsport/recycling)
+Expenditure of energy investment and operations $TOTEX^{ANN}$ and the climate impact measured in annual CO2 on the full life cycle of assets (from raw material, production, composition, and transport/recycling)
 
 ## First stage (Genetic algorithm)
 
