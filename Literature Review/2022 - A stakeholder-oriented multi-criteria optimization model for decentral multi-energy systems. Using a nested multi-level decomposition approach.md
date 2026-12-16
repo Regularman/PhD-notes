@@ -60,4 +60,5 @@ Pareto efficiency to be used as a selection criteria. Pareto dominance is where 
 
 Tabu search is done so that candidates are not allowed to be used chain after it has been examined.
 
-Simulated anneally is a local search procedure that acceprs a bad individual in the neat vicinity of the best individual based 
+Simulated annealinh is a local search procedure that accepts a bad individual in the neat vicinity of the best individual based on probability based acceptance to leave the local optima.
+- A new candidate is introduced that is not the best candidate, determined probabilitically.
