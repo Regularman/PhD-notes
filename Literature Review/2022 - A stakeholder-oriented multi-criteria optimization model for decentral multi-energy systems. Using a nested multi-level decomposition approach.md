@@ -66,3 +66,4 @@ Simulated annealing is a local search procedure that accepts a bad individual in
 Adaptive mechanism is the adjustment of recombination and mutation probabilities based on stalling degree
 - As the number of generation that have stalled is increases, the mutation and recombination probability also increases.
 
+Elitism (how to choose who passes on their genes)
