@@ -1,5 +1,6 @@
  https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8474307
 
+Look at [13] and [15] which discusses formulations of the district heating problem and the nuances around that.
 ## Contribution
 
 Highlights how the integrated planning of heating and electricity power system reduces system OPEX due to lower VRE curtailment.
